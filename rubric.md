@@ -32,7 +32,7 @@ code-planner가 계획 단계에서 위반을 예측하고, 비공개 `publish-q
 - `entity-encapsulation`: 빈약한 도메인 모델(Anemic Domain Model) 안티패턴
 - `service-boundary`: DDD의 Bounded Context
 - `integration-robustness`: Michael Nygard 『Release It!』의 회복성 패턴
-- `security`: OWASP Top 10 2025판(2026-12-12에 최신판 확인. 새 판이 나오면 이 줄을 고친다. A01 접근 통제 실패, A02 보안 설정 오류, A04 암호화 실패, A05 주입). 공급망(A03)·설계(A06)·로그인(A07)·기록(A09)은 일부만 본다. MITRE CWE Top 25에서 자주 나오는 경로 조작·파일 올리기·XSS·OS 명령 주입·CSRF도 해당 입구가 있을 때 본다. 한국 공공기관 사업이면 행정안전부·KISA 「소프트웨어 개발보안 가이드」도 대조한다
+- `security`: OWASP Top 10 2025판(2026-12-12에 최신판 확인. 새 판이 나오면 이 줄을 고친다. A01 접근 통제 실패, A02 보안 설정 오류, A04 암호화 실패, A05 주입). 공급망(A03)·설계(A06)·로그인(A07)·기록(A09)은 일부만 본다. MITRE CWE Top 25 2025판(2026-12-12에 최신판 확인)에서 자주 나오는 경로 조작·파일 올리기·XSS·OS 명령 주입·CSRF도 해당 입구가 있을 때 본다. 한국 공공기관 사업이면 행정안전부·KISA 「소프트웨어 개발보안 가이드」도 대조한다
 - `folder-structure`: 기능별 패키지(package by feature), Robert C. Martin의 Screaming Architecture
 
 ## 다른 언어에 적용할 때
