@@ -6,7 +6,7 @@
     {
       "name": "code-planner",
       "description": "코드를 쓰기 전에 질문 → 계획 → 승인을 거치게 하고, 규칙 코드는 테스트를 먼저 쓰게 하는 스킬과 훅. 계획에서 폴더 구조와 보안도 함께 본다",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "source": "./",
       "author": { "name": "jhkim" }
     }
